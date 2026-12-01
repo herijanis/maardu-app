@@ -1,7 +1,7 @@
 {
   "class": "11.erh",
   "source": "https://mgm.edupage.org/timetable/",
-  "fetchedAt": "2026-11-30T19:10:06+02:00",
+  "fetchedAt": "2026-12-01T07:10:05+02:00",
   "from": "2026-11-30",
   "to": "2026-12-20",
   "periods": [
@@ -244,11 +244,11 @@
       "end": "09:55",
       "subject": "Itaalia keel (valik)",
       "subjectKey": "itaalia keel",
-      "teacher": "Saar",
+      "teacher": null,
       "room": "204",
       "group": null,
-      "changed": false,
-      "note": null
+      "changed": true,
+      "note": "Itaalia keel (valik) - Asendused: (Saar Ille) ➔ iseseisev töö"
     },
     {
       "date": "2026-12-01",
@@ -258,11 +258,11 @@
       "end": "10:50",
       "subject": "Itaalia keel (valik)",
       "subjectKey": "itaalia keel",
-      "teacher": "Saar",
+      "teacher": null,
       "room": "204",
       "group": null,
-      "changed": false,
-      "note": null
+      "changed": true,
+      "note": "Itaalia keel (valik) - Asendused: (Saar Ille) ➔ iseseisev töö"
     },
     {
       "date": "2026-12-01",
@@ -272,11 +272,11 @@
       "end": "12:00",
       "subject": "Itaalia keel (valik)",
       "subjectKey": "itaalia keel",
-      "teacher": "Saar",
+      "teacher": null,
       "room": null,
       "group": null,
-      "changed": false,
-      "note": null
+      "changed": true,
+      "note": "Itaalia keel (valik) - Asendused: (Saar Ille) ➔ iseseisev töö"
     },
     {
       "date": "2026-12-01",
@@ -611,8 +611,8 @@
       "teacher": "Issatšenko",
       "room": "C1",
       "group": null,
-      "changed": true,
-      "note": "Itaalia keel (valik) - (Saar Ille)"
+      "changed": false,
+      "note": null
     },
     {
       "date": "2026-12-03",
@@ -625,8 +625,8 @@
       "teacher": "Linntam",
       "room": "209",
       "group": null,
-      "changed": true,
-      "note": "Itaalia keel (valik) - (Saar Ille)"
+      "changed": false,
+      "note": null
     },
     {
       "date": "2026-12-04",
@@ -636,11 +636,11 @@
       "end": "09:55",
       "subject": "Developing skills",
       "subjectKey": "developing skills",
-      "teacher": "Veiner",
+      "teacher": null,
       "room": "401",
       "group": null,
-      "changed": false,
-      "note": null
+      "changed": true,
+      "note": "Developing skills - (Veiner Evelin)"
     },
     {
       "date": "2026-12-04",
