@@ -1,7 +1,7 @@
 {
   "class": "11.erh",
   "source": "https://mgm.edupage.org/timetable/",
-  "fetchedAt": "2026-12-03T12:10:02+02:00",
+  "fetchedAt": "2026-12-03T19:10:04+02:00",
   "from": "2026-11-30",
   "to": "2026-12-20",
   "periods": [
@@ -640,7 +640,7 @@
       "room": "401",
       "group": null,
       "changed": true,
-      "note": "Developing skills - (Veiner Evelin)"
+      "note": "Developing skills - Asendused: (Veiner Evelin) ➔ iseseisev töö"
     },
     {
       "date": "2026-12-04",
