@@ -1,7 +1,7 @@
 {
   "class": "11.erh",
   "source": "https://mgm.edupage.org/timetable/",
-  "fetchedAt": "2026-12-11T07:10:04+02:00",
+  "fetchedAt": "2026-12-11T23:36:08+02:00",
   "from": "2026-12-07",
   "to": "2026-12-27",
   "periods": [
@@ -779,8 +779,8 @@
       "teacher": "Smagin",
       "room": "105",
       "group": null,
-      "changed": false,
-      "note": null
+      "changed": true,
+      "note": "Uurimistöö alused - Smagin Andrei, Tühistatud, Toimub 15.12 (8 tund)"
     },
     {
       "date": "2026-12-14",
